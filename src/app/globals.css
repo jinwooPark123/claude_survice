@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --neon-green: #39ff14;
+  --neon-red: #ff073a;
+  --neon-blue: #00ffff;
+  --neon-purple: #bc13fe;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-neon-green: var(--neon-green);
+  --color-neon-red: var(--neon-red);
+  --color-neon-blue: var(--neon-blue);
+  --color-neon-purple: var(--neon-purple);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* Utilities */
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl shadow-xl;
+  }
+  .neon-text-green {
+    text-shadow: 0 0 5px var(--neon-green), 0 0 10px var(--neon-green);
+  }
+  .neon-text-red {
+    text-shadow: 0 0 5px var(--neon-red), 0 0 10px var(--neon-red);
+  }
+  .neon-text-purple {
+    text-shadow: 0 0 5px var(--neon-purple), 0 0 15px var(--neon-purple);
+  }
+  .neon-glow-red {
+    box-shadow: 0 0 15px rgba(255, 7, 58, 0.3);
+  }
+  .neon-glow-green {
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+  }
+  .neon-glow-purple {
+    box-shadow: 0 0 15px rgba(188, 19, 254, 0.3);
+  }
+  .neon-glow-blue {
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  }
 }

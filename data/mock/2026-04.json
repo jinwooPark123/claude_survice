@@ -1,0 +1,48 @@
+{
+  "month": "2026-04",
+  "income": {
+    "basePlanned": 1500000,
+    "baseCarriedOver": 150000,
+    "baseTotal": 1650000,
+    "additional": [
+      { "label": "친구 상환", "amount": 200000 },
+      { "label": "전달 이월", "amount": 300000 }
+    ],
+    "additionalTotal": 500000
+  },
+  "expenditure": [
+    { "category": "식비", "amount": 420000, "type": "생존" },
+    { "category": "주거/통신", "amount": 450000, "type": "생존" },
+    { "category": "교통", "amount": 80000, "type": "생존" },
+    { "category": "쇼핑/여가", "amount": 720000, "type": "사치성" },
+    { "category": "기타", "amount": 380000, "type": "사치성" }
+  ],
+  "persona": "국밥집 욕쟁이 할매",
+  "excuse": "4월에 친구 생일이랑 봄 여행 준비하다 보니 좀 많이 썼어요. 친구가 빌려간 돈 받은 거 있어서 괜찮다 생각했는데...",
+  "spending": {
+    "total": 2050000,
+    "fromBase": 1650000,
+    "fromAdditional": 400000,
+    "additionalUsageRate": 0.8,
+    "penaltyTriggered": true
+  },
+  "analysis": {
+    "roast": "아이고 이 화상아! 지난달 이월금 15만원에다가 친구한테 받은 돈까지 다 털어먹었구만! 쇼핑에 72만원, 기타에 38만원이 뭐꼬! 봄 여행이 뭐가 그리 급해서 추가 수입 80%를 갖다 바쳤어? 당장 굶어죽게 생겼구마는 다음 달부터 정신 똑바로 차려야 할 낀데!",
+    "nextMonthBudget": [
+      { "category": "식비", "amount": 400000, "delta": -20000 },
+      { "category": "주거/통신", "amount": 450000, "delta": 0 },
+      { "category": "교통", "amount": 80000, "delta": 0 },
+      { "category": "쇼핑/여가", "amount": 250000, "delta": -470000 },
+      { "category": "기타", "amount": 100000, "delta": -280000 }
+    ],
+    "luxurySeizeAmount": 220000,
+    "baseSurplus": 0,
+    "additionalSurplus": 100000,
+    "totalSurplus": 100000,
+    "savingsRecommended": 50000,
+    "rewardBudget": 50000,
+    "rewardSuggestion": "이번 달은 너무 써버려서 보상 예산이 50,000원밖에 없습니다. 편의점 디저트 한 번으로 마무리하세요.",
+    "penaltyTriggered": true
+  },
+  "applied": true
+}

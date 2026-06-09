@@ -1,0 +1,48 @@
+{
+  "month": "2026-05",
+  "income": {
+    "basePlanned": 1500000,
+    "baseCarriedOver": 0,
+    "baseTotal": 1500000,
+    "additional": [
+      { "label": "당근마켓 판매", "amount": 50000 },
+      { "label": "전달 이월", "amount": 100000 }
+    ],
+    "additionalTotal": 150000
+  },
+  "expenditure": [
+    { "category": "식비", "amount": 360000, "type": "생존" },
+    { "category": "주거/통신", "amount": 450000, "type": "생존" },
+    { "category": "교통", "amount": 65000, "type": "생존" },
+    { "category": "쇼핑/여가", "amount": 350000, "type": "사치성" },
+    { "category": "기타", "amount": 120000, "type": "사치성" }
+  ],
+  "persona": "군대 악마 조교",
+  "excuse": "지난달 반성하고 이번 달은 진짜 아끼려고 노력했어요. 쇼핑도 꼭 필요한 것만 샀고요.",
+  "spending": {
+    "total": 1345000,
+    "fromBase": 1345000,
+    "fromAdditional": 0,
+    "additionalUsageRate": 0,
+    "penaltyTriggered": false
+  },
+  "analysis": {
+    "roast": "차렷! 지난달 추가 수입 과소비 경고 이후 이번 달 총 지출 1,345,000원으로 기본 예산 내 복귀했습니다! 정신 상태 일부 회복 확인됐습니다! 다만 쇼핑/여가 350,000원, 아직 방심은 이릅니다! 다음 달도 이 기강 상태를 유지하면 훈련병 딱지를 떼줄 수도 있겠습니다!",
+    "nextMonthBudget": [
+      { "category": "식비", "amount": 360000, "delta": 0 },
+      { "category": "주거/통신", "amount": 450000, "delta": 0 },
+      { "category": "교통", "amount": 65000, "delta": 0 },
+      { "category": "쇼핑/여가", "amount": 280000, "delta": -70000 },
+      { "category": "기타", "amount": 96000, "delta": -24000 }
+    ],
+    "luxurySeizeAmount": 94000,
+    "baseSurplus": 155000,
+    "additionalSurplus": 150000,
+    "totalSurplus": 305000,
+    "savingsRecommended": 152500,
+    "rewardBudget": 152500,
+    "rewardSuggestion": "이번 달 절약에 성공했습니다. 보상 예산 152,500원으로 좋아하는 식당에서 맛있는 한 끼나 오랫동안 갖고 싶었던 소품을 구매해 보세요.",
+    "penaltyTriggered": false
+  },
+  "applied": true
+}
